@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>香蕉，点按与长按</title>
+  <link rel="stylesheet" href="banana.css">
+</head>
+<body>
+  <header class="top"></header>
+  <main class="stage" id="stage">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="pile" id="pile"></div>
+    <button class="sticker" id="sticker" type="button" aria-label="香蕉，点按散开，长按蓄力炸开">
+      <span class="float">
+        <img src="assets/bananas.webp" alt="" draggable="false">
+      </span>
+    </button>
+  </main>
+  <script src="banana.js"></script>
+</body>
+</html>
